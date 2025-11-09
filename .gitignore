@@ -1,0 +1,31 @@
+# Build artifacts
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Secrets (don’t commit real credentials)
+appsettings.*.json  # only if it contains passwords, API keys, or connection strings
+secrets.json
+
+# IIS publish output
+*.pubxml
+*.publishproj
+
+# Visual Studio cache
+.vs/
+
+# Packages (can be restored via NuGet)
+packages/
+*.nupkg
+
+# Node modules (if using npm/yarn for frontend)
+node_modules/
